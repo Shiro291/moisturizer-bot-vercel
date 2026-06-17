@@ -1,0 +1,29 @@
+# Bot files
+bot_core.py
+storage.py
+api/webhook.py
+setup_webhook.py
+requirements.txt
+vercel.json
+
+# Supabase seed data (uploaded to Supabase on first cold start)
+maps/*.json
+configs/*.json
+
+# Local env / secrets
+.env
+.env.local
+*.pyc
+__pycache__/
+.DS_Store
+
+# Vercel
+.vercel/
+
+# Old / non-serverless artifacts
+*.zip
+tool-results/
+moisturizer_test/
+Dockerfile
+render.yaml
+supabase_setup.sql
