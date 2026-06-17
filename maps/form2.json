@@ -1,0 +1,9576 @@
+{
+  "form_id": "e/1FAIpQLSeUiB5TExdEMNh-3qyVuBQGEASreFk0UTQaWYy0UW2JbfMHrg",
+  "title": "Kuesioner Uji MOISTURIZER-3 (UE-KHM-3) H7",
+  "scraped_at": "2026-06-12T00:00:00",
+  "day1_start": "2026-06-11",
+  "items": [
+    {
+      "id": 541770751,
+      "text": "Nama Lengkap",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        1045476773
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 510910271,
+      "text": "Hari ke -",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1265018843
+      ],
+      "options": [
+        "Hari ke 1",
+        "Hari ke 7"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 679708586,
+      "text": "IDENTITAS PESERTA UJI",
+      "type": 8,
+      "type_name": "section",
+      "entries": [],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1374960399,
+      "text": "Usia (tahun)",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        394848476
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 512824494,
+      "text": "Nomor Telepon",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        1579660495
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1260250982,
+      "text": "Pekerjaan",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        1015049374
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 870932324,
+      "text": "Jenis Kelamin",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        730207587
+      ],
+      "options": [
+        "Perempuan",
+        "Laki-laki"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1903943161,
+      "text": "Tipe kulit",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        552726329
+      ],
+      "options": [
+        "Kering",
+        "Normal",
+        "Berminyak",
+        "Kombinasi",
+        "Sensitif"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 2131889579,
+      "text": "Apakah Anda memilki skintone sawo matang, gelap, atau gelap sekali?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        2058397504
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 16650021,
+      "text": "Warna Kulit/Skin Tone",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        820006561
+      ],
+      "options": [
+        "Gelap",
+        "Sawo matang",
+        "Gelap Sekali/Hitam"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1307777211,
+      "text": "Masalah Kulit",
+      "type": 4,
+      "type_name": "checkbox",
+      "entries": [
+        1452880260
+      ],
+      "options": [
+        "Berjerawat",
+        "Flek Hitam",
+        "Keriput",
+        "Bekas Jerawat",
+        "Kulit Ketarik",
+        "Kulit Bertekstur",
+        "Kusam",
+        "Alergi terhadap bahan tertentu"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1432174146,
+      "text": "Lifestye/Kegiatan",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1945783195
+      ],
+      "options": [
+        "Seharian berkegiatan di dalam ruangan ber AC (minimal 8 jam)",
+        "Mobilisasi dengan kendaraan umum (ojek, KRL, LRT, MRT, Transjakarta) atau naik motor pribadi"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 114503432,
+      "text": "Apakah Anda mengalami gatal disertai dengan benjolan (biduran) selama 3 bulan terakhir?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1826805787
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1395047078,
+      "text": "Jika Alergi terhadap bahan tertentu (Sebutkan)",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        803806186
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 295870805,
+      "text": "Aktivitas yang dilakukan diluar ruangan / rumah",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        1011366212
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1620211569,
+      "text": "Produk MOISTURIZER yang pernah digunakan",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        1308326377
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 608823377,
+      "text": "Apa saja hal yang membuat Anda memilih merek MOISTURIZER yang Anda sebutkan sebelumnya?",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        231500146
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 986261282,
+      "text": "Sudah berapa lama Anda menggunakan MOISTURIZER yang Anda sebutkan sebelumnya?",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        1606572452
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 521168371,
+      "text": "Apa yang membuat Anda tetap menggunakan MOISTURIZER yang Anda sebutkan sebelumnya dan tidak menggantinya dengan merek lain?",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        257737951
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 622187608,
+      "text": "Apa yang Anda sukai dari merek MOISTURIZER yang biasa Anda gunakan saat ini?",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        1135911819
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 541480939,
+      "text": "Apa yang tidak Anda sukai dari merek MOISTURIZER yang biasa Anda gunakan saat ini?",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        506715005
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1040365439,
+      "text": "Kesulitan apa yang Anda hadapi saat menggunakan merek MOISTURIZER yang saat ini sedang biasa Anda gunakan?",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        1175354026
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 263966160,
+      "text": "Jika ada merek / produk MOISTURIZER baru yang sedang viral di pasaran, seberapa besar keinginan Anda untuk beralih dari merek yang sedang Anda gunakan saat ini?",
+      "type": 5,
+      "type_name": "scale",
+      "entries": [
+        1561945622
+      ],
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 593076684,
+      "text": "Biasanya apa yang membuat Anda akhirnya membeli merek / produk baru MOISTURIZER yang sedang viral di pasaran tersebut?",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        1148141300
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1873528412,
+      "text": "Jika Anda dapat berimajinasi dan menciptakan MOISTURIZER idaman versi Anda sendiri, MOISTURIZER seperti apa yang ingin Anda ciptakan?",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        672671237
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1464219201,
+      "text": "Jika Anda bisa membeli merek atau produk MOISTURIZER apa pun, apa yang akan Anda beli? (Sebutkan sebanyak yang diinginkan)",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        1055884511
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 328433816,
+      "text": "Apa yang membuat Anda memilih merek-merek MOISTURIZER yang Anda sebutkan sebelumnya?",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        1770232996
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 486414994,
+      "text": "Produk sabun muka (Face Wash) yang biasa digunakan sehari-hari",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        504824098
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1949974586,
+      "text": "Produk Sunscreen yang biasa digunakan sehari-hari",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        827991762
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1053784444,
+      "text": "Produk Rangkaian/Regime Skincare yang biasa digunakan sehari-hari (sebutkan detail nama produk dan merknya)",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        1182897587
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1064439150,
+      "text": "Apakah Anda terbiasa menggunakan produk-produk yang mengeksfoliasi kulit?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        73184231
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 341924702,
+      "text": "Jika Ya, sebutkan nama produk dan merknya",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        867043270
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 786527774,
+      "text": "Apakah Anda pernah mempunyai riwayat/pernah mengalami hal-hal berikut",
+      "type": 4,
+      "type_name": "checkbox",
+      "entries": [
+        891595339
+      ],
+      "options": [
+        "Asma / bengek / sesak nafas",
+        "Bersin-bersin di pagi hari atau bersin-bersin saat terkena bahan yang membuat alergi",
+        "Punya eksim/ gatal-gatal",
+        "Terkadang bentol-bentol / biduran / gidu",
+        "Riwayat gatal bila kontak / terkena dengan bahan tertentu (misal logam, karet, produk lainnya)"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1249546615,
+      "text": "Apakah anda menggunakan masker setiap hari?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1992267076
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 485456224,
+      "text": "Berapa jam anda menggunakan masker per hari?",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        526398222
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1068141690,
+      "text": "Jenis masker yg anda gunakan?",
+      "type": 4,
+      "type_name": "checkbox",
+      "entries": [
+        1242758318
+      ],
+      "options": [
+        "KN95",
+        "KF95",
+        "KN94",
+        "Masker medis",
+        "Masker kain",
+        "Duckbill"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1093602155,
+      "text": "Pilih 5 pernyataan yang paling menggambarkan Anda dan sikap Anda terhadap kecantikan/produk kecantikan.",
+      "type": 4,
+      "type_name": "checkbox",
+      "entries": [
+        1276597073
+      ],
+      "options": [
+        "Saya sering mengambil risiko/ melakukan hal-hal yang tidak biasa",
+        "Saya selalu menjadi yang terdepan untuk mencoba produk-produk perawatan diri",
+        "Saya tidak begitu paham mengenai produk perawatan diri/makeup, tetapi jika produk itu terlihat premium saya akan membelinya",
+        "Hal sensorial seperti wangi dan glitter (kilau) yang ada di produk kecantikan membuat saya bersemangat untuk membelinya",
+        "Saya akan membeli produk make up yang sedang viral atau ramai dibicarakan di media sosial oleh para ahli kecantikan/KOL/influencer",
+        "Saya sering mengorbankan beberapa hal (seperti pekerjaan, hobi, dll) agar saya bisa fokus untuk keluarga saya",
+        "Saya selalu menjadi diri saya sendiri dan tidak akan mengubahnya untuk membuat orang lain senang",
+        "Saya lebih suka produk riasan yang memberikan tampilan natural/alami saat diaplikasikan",
+        "Saya menggunakan produk kecantikan untuk menutupi tanda-tanda penuaan seperti kerutan dan garis halus",
+        "Saya puas dengan kecantikan alami saya, baik kecantikan dalam diri (kepribadian) maupun penampilan, dan ingin menjaganya",
+        "Saya selalu up-to-date/kekinian soal tren kecantikan",
+        "Dalam hal kecantikan, saya seorang perfeksionis, ingin penampilan yang menakjubkan dan membuat saya tampil berbeda",
+        "Saya secara aktif mencari informasi terkini mengenai produk perawatan wajah/ makeup",
+        "Saya berharap produk kecantikan memberi saya tampilan sempurna (flawless) yang bertahan lama",
+        "Saya mencari manfaat baik instan maupun jangka panjang. Manfaat instan seperti mencerahkan dan juga manfaat jangka panjang seperti memperbaiki kondisi kulit saya",
+        "Kulit saya rentan terhadap masalah jadi saya selalu berusaha mencari pilihan produk kecantikan yang paling aman",
+        "Saya menghargai merek yang inklusif/universal dalam citra/imej dan tindakan mereka",
+        "Saya ingin mempertahankan kondisi dan penampilan kulit yang baik dalam jangka panjang",
+        "Saya lebih berhati-hati mengenai asal/ sumber produk perawatan diri yang saya gunakan, lebih dari apapun",
+        "Saya sangat khawatir mengenai keamanan jangka panjang dari penggunaan produk perawatan wajah (face care)/ make up",
+        "Saya selalu mencari kualitas terbaik selama harganya sesuai",
+        "Saya merasa kewalahan dengan segala produk perawatan diri yang tersedia",
+        "Saya mencari produk kecantikan yang memberikan hasil akhir yang mengesankan untuk menyempurnakan fitur wajah saya",
+        "Saya mengharapkan efisiensi dalam pengemasan produk kecantikan (seperti kemasan isi ulang) sehingga saya dapat menggunakannya kembali",
+        "Saya sangat mempertimbangkan produk kecantikan yang digunakan dan direkomendasikan oleh teman/rekan saya"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1805402627,
+      "text": "BAGIAN II - EVALUASI MANFAAT PRODUK MOISTURIZER – HARI KE-1",
+      "type": 8,
+      "type_name": "section",
+      "entries": [],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1541763997,
+      "text": "1. Apa yang Anda rasakan setelah menggunakan MOISTURIZER A selama 1 hari?",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        653770719
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 942484711,
+      "text": "2. Apa yang Anda rasakan setelah menggunakan MOISTURIZER B selama 1 hari?",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        19322852
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 253811890,
+      "text": "Terdapat 7 pilihan di setiap pertanyaan, mohon pilih salah satu yang menurut anda benar. Jika pilihan 1-7 tidak terlihat semua, silahkan digeser ke sebelah kanan.",
+      "type": 6,
+      "type_name": "image",
+      "entries": [],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1026140911,
+      "text": "1. Tekstur Moisturizer disukai",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        2066458340,
+        1392877097
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1266075287,
+      "text": "2. Aroma Moisturizer disukai",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1110225092,
+        224168401
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 871589900,
+      "text": "3. Moisturizer tidak memberikan aroma mengganggu saat digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1719878592,
+        1462592856
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 291385500,
+      "text": "4. Moisturizer terasa ringan dan mudah diratakan saat digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1356721763,
+        1529592846
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 667386064,
+      "text": "5. Moisturizer terasa cepat meresap setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1492116511,
+        2113028888
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1208954250,
+      "text": "6. Moisturizer memberikan hasil akhir matte tanpa kilap setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        196011586,
+        43575922
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1384674733,
+      "text": "7. Moisturizer memberikan hasil akhir yang tidak berminyak setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1366726026,
+        1026029704
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 2072141226,
+      "text": "8. Moisturizer tidak memberikan rasa berminyak setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        207606583,
+        1189642115
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1996622455,
+      "text": "9. Moisturizer tidak memberikan rasa berminyak selama digunakan beraktivitas",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1437281008,
+        1350381924
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 467287641,
+      "text": "10. Moisturizer tidak memberikan rasa lengket di kulit setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        310030315,
+        2122384377
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 397699710,
+      "text": "11. Moisturizer terasa ringan tanpa rasa tebal / layer feels setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1933022067,
+        14195558
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 159260186,
+      "text": "12. Moisturizer memberikan rasa segar pada kulit setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1636290511,
+        265989488
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1972833130,
+      "text": "13. Moisturizer membuat kulit terasa segar dan berenergi sesaat setelah pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        2100371003,
+        534806736
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 905870593,
+      "text": "14. Moisturizer membuat kulit langsung terasa lebih segar, bertenaga, dan tampak hidup seketika setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1369462738,
+        827606797
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 2068151308,
+      "text": "15. Moisturizer membuat kulit terlihat lebih segar dan tidak lelah setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        518233555,
+        2026982480
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 532517701,
+      "text": "16. Moisturizer tidak membuat kulit terasa ketarik setelah pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1513396618,
+        171055840
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1968686590,
+      "text": "17. Moisturizer tidak membuat kulit terasa kering ketarik setelah pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1648282307,
+        1069017048
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 592044693,
+      "text": "18. Moisturizer membantu mengurangi rasa ketarik dan rasa tidak nyaman pada wajah akibat kulit dehidrasi setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        744482624,
+        1969331791
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1306421760,
+      "text": "19. Moisturizer membuat kulit terasa lebih kenyal (plumpy) sesaat setelah pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        612218004,
+        1513347078
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 2115612310,
+      "text": "20. Moisturizer melembabkan kulit seketika setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        965403834,
+        469971512
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 150284227,
+      "text": "21. Moisturizer memberikan efek melembabkan wajah setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1586243444,
+        940637624
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 2114912164,
+      "text": "22. Moisturizer dapat meningkatkan kelembaban kulit setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        2067963198,
+        2120191745
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1135897909,
+      "text": "23. Moisturizer dapat mengurangi kulit kering setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1769282121,
+        879206046
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 465991616,
+      "text": "24. Moisturizer dapat meningkatkan hidrasi kulit seketika setelah pemakaian pertama",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1974816477,
+        1852269094
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1804761096,
+      "text": "25. Moisturizer membuat kulit terasa lebih terhidrasi, berenergi dan segar setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        7389533,
+        56088604
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1909725482,
+      "text": "26. Moisturizer membuat kulit tampak lebih sehat dan berenergi setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1803950723,
+        647006101
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 352325810,
+      "text": "27. Moisturizer membuat kulit wajah tidak mudah kering setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        468390024,
+        1549908916
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1026910942,
+      "text": "28. Moisturizer membuat kulit terasa lebih kuat dan tidak mudah kering akibat faktor lingkungan (AC, panas, dll) setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1857858952,
+        1704140206
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 593963117,
+      "text": "29. Moisturizer membuat kulit terasa lebih lembab lebih lama setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1532006298,
+        755165329
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 491793081,
+      "text": "30. Moisturizer membuat kulit terhidrasi tanpa menyebabkan kulit menjadi berminyak berlebih setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        452465329,
+        1669432499
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 668174174,
+      "text": "31. Moisturizer tidak membuat kulit wajah terasa berminyak setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1345982585,
+        1813132152
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 671628404,
+      "text": "32. Moisturizer tidak membuat kulit wajah tampak berminyak setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        615233435,
+        112941587
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 575716078,
+      "text": "33. Moisturizer dapat mempertahankan kulit dari tampilan wajah yang berminyak setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        879649995,
+        3803492
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 187623826,
+      "text": "34. Moisturizer mengurangi produksi sebum/minyak berlebih di kulit setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        123696991,
+        1044709747
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1372822523,
+      "text": "35. Moisturizer memperkuat skin barrier setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        144384488,
+        1736252638
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 151379139,
+      "text": "36. Setelah digunakan, Moisturizer membuat skin barrier terasa lebih kuat dan tidak mudah iritasi dari hari ke hari",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        265557179,
+        938563421
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1507502669,
+      "text": "37. Moisturizer memberikan efek menenangkan pada kulit (soothing/calming effect) setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1608968445,
+        463915989
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1119624048,
+      "text": "38. Moisturizer tidak membuat kulit wajah kusam setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1530386931,
+        1098371609
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 946918995,
+      "text": "39. Moisturizer membuat kulit terlihat berkurang kusamnya seketika setelah pemakaian pertama",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1703045389,
+        177459130
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1718146965,
+      "text": "40. Moisturizer tidak membuat wajah menjadi kurang segar setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1072962186,
+        1928209868
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1004454946,
+      "text": "41. Moisturizer dapat membuat kulit wajah terlihat lebih cerah setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1562701211,
+        755285735
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1759387284,
+      "text": "42. Moisturizer dapat membuat kulit wajah terlihat lebih glowing setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1000323328,
+        53360801
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 180250109,
+      "text": "43. Moisturizer dapat membuat kulit wajah terlihat lebih cerah dan glowing setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1940348920,
+        1753441280
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 308905203,
+      "text": "44. Moisturizer dapat membuat noda hitam/bekas jerawat berkurang setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1707136167,
+        1289801958
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 226662805,
+      "text": "45. Moisturizer dapat memudarkan noda hitam/bekas jerawat setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        179382252,
+        283229975
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1672388161,
+      "text": "46. Moisturizer dapat menyamarkan tampilan noda hitam/bekas jerawat setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1045547829,
+        89941932
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1214817700,
+      "text": "47. Moisturizer membuat tekstur kulit wajah terasa menjadi lebih baik setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        692611021,
+        1585227514
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 2036864894,
+      "text": "48. Moisturizer membuat kulit terasa lebih halus dan lembut setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        737103708,
+        1080136743
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 805316281,
+      "text": "49. Moisturizer dapat mengurangu tekstur kasar pada kulit setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        663523642,
+        1617523087
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1892728068,
+      "text": "50. Moisturizer membuat tekstur kulit terlihat lebih rata dan tidak kasar setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        359251785,
+        712695090
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 21797411,
+      "text": "51. Moisturizer dapat menghaluskan kulit tidak bersisik (flaky skin) setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        321150047,
+        1796273492
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1918939244,
+      "text": "52. Moisturizer dapat mengurangi tampilan kulit bersisik (flaky skin) setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        14453566,
+        1719289167
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1326548430,
+      "text": "53. Moisturizer mengurangi kulit kering yang bersisik dan mengelupas setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        613212382,
+        1660636922
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1007778572,
+      "text": "54. Moisturizer dapat menghaluskan kulit kasar (akibat kulit kering) setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1813185454,
+        1296374212
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 87781215,
+      "text": "55. Moisturizer dapat mengurangi tampilan kulit kulit kasar (akibat kulit kering) setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        124057341,
+        1584268840
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1617488557,
+      "text": "56. Setelah digunakan, Moisturizer dapat melembabkan kulit bersisik (flaky skin) akibat kering",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1979761342,
+        1101126367
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1720076610,
+      "text": "57. Moisturizer dapat melembabkan kulit kasar (akibat kulit kering) setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1691943472,
+        1110126983
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 355144321,
+      "text": "58. Moisturizer mengurangi kulit kasar dan mengelupas pada area kulit yang mengalami dehidrasi setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1459119254,
+        1511064783
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1695491004,
+      "text": "59. Moisturizer membuat pori-pori terlihat lebih kecil setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        2069410529,
+        787500088
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 844446345,
+      "text": "60. Moisturizer membuat pori-pori lebih tidak terlihat (less visible) setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1398379840,
+        1942331560
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1075265924,
+      "text": "61. Moisturizer membuat tampilan pori-pori terlihat sedikit samar atau lebih halus sejak pemakaian pertama",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        651887682,
+        1671716092
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 667476111,
+      "text": "62. Moisturizer tidak pedih di mata setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        2040129396,
+        1618501636
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1740042519,
+      "text": "63. Moisturizer tidak ada rasa panas, perih, gatal, stinging, dan redness saat pemakaian pertama",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1127173219,
+        1164193316
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1398768948,
+      "text": "64. Moisturizer tidak menyebabkan iritasi/perih setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1160465806,
+        1889370353
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1350783714,
+      "text": "65. Moisturizer tidak menyebabkan iritasi/perih saat digunakan pada kulit yang baru dicukur",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1250207365,
+        1023344769
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1140548011,
+      "text": "66. Moisturizer nyaman digunakan pada kulit yang baru dicukur",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1574928212,
+        2017291714
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 703386186,
+      "text": "67. Moisturizer tidak menimbulkan kemerahan setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        16639246,
+        936367930
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 2027068389,
+      "text": "68. Penggunaan Moisturizer tidak menimbulkan bruntusan/jerawat setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        542527217,
+        1292906036
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 803438128,
+      "text": "69. Penggunaan Moisturizer tidak menimbulkan komedo setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        714054704,
+        2125891398
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 906109886,
+      "text": "70. Penggunaan Moisturizer tidak menyebabkan kulit menjadi kering setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        938099394,
+        420049426
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 356742418,
+      "text": "71. Moisturizer nyaman digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        759769441,
+        510311464
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1733644283,
+      "text": "72. Moisturizer nyaman untuk digunakan bersamaan dengan sunscreen",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1461734889,
+        279738907
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1074241190,
+      "text": "73. Moisturizer memiliki formula yang nyaman digunakan sehari-hari",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        853348674,
+        1092945823
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1693892473,
+      "text": "74. Moisturizer cocok digunakan untuk tipe kulit saya",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        554773024,
+        1935076112
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1355124245,
+      "text": "75. Moisturizer terasa cocok digunakan untuk semua tipe kulit bahkan tipe kulit sensitif setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1414375682,
+        2084837102
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 652445723,
+      "text": "76. Setelah menggunakan Moisturizer, kulit menjadi tidak mudah kering saat berada di ruangan ber-AC",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1934058576,
+        747920063
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1812301650,
+      "text": "77. Setelah menggunakan Moisturizer, kulit tetap terasa lembap meskipun berada di lingkungan ber-AC",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1913743234,
+        759512113
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 686794595,
+      "text": "78. Setelah menggunakan Moisturizer, kulit tidak terasa kering saat beraktivitas di luar ruangan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1731365526,
+        684373996
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 417757478,
+      "text": "79. Moisturizer menjaga kulit dari dehidrasi akibat penggunaan AC atau kegiatan outdoor setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        372484694,
+        782516124
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1261791638,
+      "text": "80. Moisturizer terasa masih melembabkan kulit hingga 2 jam setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1051046338,
+        1091531619
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1270661753,
+      "text": "81. Moisturizer terasa masih melembabkan kulit hingga 4 jam setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        111510284,
+        603212497
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1904424603,
+      "text": "82. Moisturizer terasa masih melembabkan kulit hingga 6 jam setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        28067638,
+        1787606859
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 648540389,
+      "text": "83. Moisturizer terasa masih melembabkan kulit hingga 8 jam setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1177318091,
+        1851687321
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 165883655,
+      "text": "84. Moisturizer membuat kulit nyaman tanpa rasa kering setelah digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        567064484,
+        1592282745
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 704094621,
+      "text": "85. Moisturizer terasa ringan setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1165454269,
+        743364577
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 878118570,
+      "text": "86. Moisturizer memberikan hasil akhir matte tanpa kilap setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        651839182,
+        943566995
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1342768838,
+      "text": "87. Moisturizer memberikan hasil akhir yang tidak berminyak setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1525258356,
+        186845695
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 700799129,
+      "text": "88. Moisturizer tidak memberikan rasa berminyak setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        165648299,
+        2116394699
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 926766322,
+      "text": "89. Setelah 1 hari digunakan, Moisturizer tidak memberikan rasa berminyak selama digunakan beraktivitas",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1529272764,
+        1699488907
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 715777081,
+      "text": "90. Moisturizer tidak memberikan rasa lengket di kulit setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        2075519759,
+        769119285
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1340016068,
+      "text": "91. Moisturizer terasa ringan tanpa rasa tebal / layer feels setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        774656802,
+        310473304
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1188717532,
+      "text": "92. Moisturizer memberikan rasa segar pada kulit setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1841324939,
+        1488450898
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 160353443,
+      "text": "93. Moisturizer membuat kulit terasa lebih segar seharian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        629998836,
+        72980655
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 516705182,
+      "text": "94. Moisturizer membuat kulit terasa segar dan berenergi setelah 1 hari pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1886062493,
+        952300401
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 593007389,
+      "text": "95. Moisturizer membuat kulit langsung terasa lebih segar, bertenaga, dan tampak hidup setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1330023762,
+        1354616628
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1269849606,
+      "text": "96. Moisturizer membuat kulit terlihat lebih segar dan tidak lelah setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        837827197,
+        324810933
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 237511817,
+      "text": "97. Moisturizer membuat kulit terlihat lebih segar dan tidak lelah seharian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        118894705,
+        1874626036
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 909831335,
+      "text": "98. Setelah 1 hari menggunakan Moisturizer, kulit tampak lebih terhidrasi, segar, dan energized/”awake” dibandingkan hari sebelumnya",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1191013380,
+        530445286
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1538162137,
+      "text": "99. Moisturizer tidak membuat kulit terasa ketarik setelah 1 hari pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1382627258,
+        652794463
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1519041168,
+      "text": "100. Moisturizer tidak membuat kulit terasa kering ketarik setelah 1 hari pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        8230663,
+        1961522273
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 441417495,
+      "text": "101. Moisturizer membantu mengurangi rasa ketarik dan rasa tidak nyaman pada wajah akibat kulit dehidrasi setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        583240797,
+        2132898460
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1108619593,
+      "text": "102. Moisturizer membuat kulit terasa lebih kenyal (plumpy) setelah 1 hari pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1031831087,
+        1941437486
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1291565078,
+      "text": "103. Moisturizer melembabkan kulit seketika setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1716614181,
+        86522327
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1853318168,
+      "text": "104. Moisturizer memberikan efek melembabkan wajah setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        530502309,
+        82734807
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1370774189,
+      "text": "105. Moisturizer dapat meningkatkan kelembaban kulit setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1169308487,
+        310974136
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 101271611,
+      "text": "106. Moisturizer dapat mengurangi kulit kering setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        517438037,
+        2083589827
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 632589730,
+      "text": "107. Moisturizer dapat meningkatkan hidrasi kulit setelah 1 hari pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1517081637,
+        1940397701
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1691062927,
+      "text": "108. Moisturizer membuat kulit terasa lebih terhidrasi, berenergi dan segar setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1318883769,
+        1560227285
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1929932188,
+      "text": "109. Moisturizer membuat kulit tampak lebih sehat dan berenergi setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        791347132,
+        234348155
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 831640909,
+      "text": "110. Moisturizer membuat kulit wajah tidak mudah kering setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        990713145,
+        1967477303
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 652450298,
+      "text": "111. Moisturizer membuat kulit terasa lebih kuat dan tidak mudah kering akibat faktor lingkungan (AC, panas, dll) setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        899062952,
+        1201597553
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 208267814,
+      "text": "112. Moisturizer membuat kulit terasa lebih lembab lebih lama setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        835347470,
+        343413725
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1285385862,
+      "text": "113. Kelembaban kulit tetap terjaga selama 24 jam setelah menggunakan Moisturizer",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        458736261,
+        1520924375
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 700961843,
+      "text": "114. Hidrasi kulit tetap terjaga selama 24 jam setelah menggunakan Moisturizer",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1911973217,
+        1560718629
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 171155816,
+      "text": "115. Moisturizer membuat kulit terhidrasi tanpa menyebabkan kulit menjadi berminyak berlebih setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1578668376,
+        2065970064
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1205096654,
+      "text": "116. Moisturizer tidak membuat kulit wajah terasa berminyak setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1780025306,
+        1353935498
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1088907504,
+      "text": "117. Moisturizer tidak membuat kulit wajah tampak berminyak setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1744868986,
+        1369366410
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 523164237,
+      "text": "118. Moisturizer dapat mempertahankan kulit dari tampilan wajah yang berminyak setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1592852523,
+        1880115235
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 698505499,
+      "text": "119. Moisturizer mengurangi produksi sebum/minyak berlebih di kulit setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        616764122,
+        1233796446
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 360567053,
+      "text": "120. Setelah 1 hari menggunakan Moisturizer, kulit terasa lebih seimbang (tidak terlalu berminyak dan tidak kering)",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1495678942,
+        1978646504
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 818004484,
+      "text": "121. Moisturizer memperkuat skin barrier setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        2024487986,
+        1993181892
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 661127139,
+      "text": "122. Setelah 1 hari digunakan, Moisturizer membuat skin barrier terasa lebih kuat dan tidak mudah iritasi dari hari ke hari",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1894316109,
+        1361765931
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 580834398,
+      "text": "123. Moisturizer memberikan efek menenangkan pada kulit (soothing/calming effect) setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        518338727,
+        1456807622
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 683988747,
+      "text": "124. Setelah 1 hari menggunakan Moisturizer, terasa ada perubahan yang nyata, kulit tampak lebih sehat daripada sebelum menggunakan produk",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        627562974,
+        287276152
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 474185416,
+      "text": "125. Setelah 1 hari menggunakan Moisturizer, terasa ada perubahan yang nyata, kulit lebih cepat pulih saat sedang iritasi/ dehidrasi",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        2050080322,
+        584815462
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 807015634,
+      "text": "126. Setelah 1 hari menggunakan Moisturizer, kulit tampak lebih halus dibandingkan hari sebelumnya",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        322296634,
+        1844036380
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1136940598,
+      "text": "127. Setelah 1 hari menggunakan Moisturizer, area kulit yang kering dan mengelupas terlihat lebih berkurang dibandingkan hari sebelumnya",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1500267365,
+        1553498765
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1379425994,
+      "text": "128. Setelah 1 hari menggunakan Moisturizer, kulit tampak semakin tidak kusam dibandingkan hari sebelumnya",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        126538431,
+        791253746
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 151820674,
+      "text": "129. Moisturizer tidak membuat kulit wajah kusam setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1507642512,
+        717083475
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1050690452,
+      "text": "130. Moisturizer membuat kulit terlihat berkurang kusamnya setelah 1 hari pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        293611470,
+        1162890024
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1343017963,
+      "text": "131. Moisturizer tidak membuat wajah menjadi kurang segar setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1944916402,
+        533050167
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 61966409,
+      "text": "132. Moisturizer dapat membuat kulit wajah terlihat lebih cerah setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        2045974382,
+        17298189
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 271743466,
+      "text": "133. Moisturizer dapat membuat kulit wajah terlihat lebih glowing setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1987012551,
+        2135428789
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 334717259,
+      "text": "134. Moisturizer dapat membuat kulit wajah terlihat lebih cerah dan glowing setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        29669477,
+        708605301
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 364702491,
+      "text": "135. Moisturizer dapat membuat noda hitam/bekas jerawat berkurang setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1952907768,
+        273366170
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 850177547,
+      "text": "136. Moisturizer dapat memudarkan noda hitam/bekas jerawat setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1924689833,
+        1709402760
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 379533920,
+      "text": "137. Moisturizer dapat menyamarkan tampilan noda hitam/bekas jerawat setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        260099012,
+        151957535
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 581305460,
+      "text": "138. Moisturizer membuat tekstur kulit wajah terasa menjadi lebih baik setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1652990485,
+        142511728
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1040225409,
+      "text": "139. Moisturizer membuat kulit terasa lebih halus dan lembut setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1000495942,
+        339313876
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 416746923,
+      "text": "140. Moisturizer dapat mengurangu tekstur kasar pada kulit setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        112579256,
+        1269627715
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1001688318,
+      "text": "141. Moisturizer membuat tekstur kulit terlihat lebih rata dan tidak kasar setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1234711371,
+        131318260
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 280137709,
+      "text": "142. Moisturizer dapat menghaluskan kulit tidak bersisik (flaky skin) setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        776867207,
+        1798717881
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 129082129,
+      "text": "143. Moisturizer dapat mengurangi tampilan kulit bersisik (flaky skin) setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        758418572,
+        2102075536
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1056751214,
+      "text": "144. Moisturizer mengurangi kulit kering yang bersisik dan mengelupas setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1052259906,
+        1680583220
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 2079148702,
+      "text": "145. Moisturizer dapat menghaluskan kulit kasar (akibat kulit kering) setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        529767413,
+        1792236401
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1593168259,
+      "text": "146. Moisturizer dapat mengurangi tampilan kulit kulit kasar (akibat kulit kering) setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        661150199,
+        1798400827
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1966293009,
+      "text": "147. Setelah 1 hari digunakan, Moisturizer dapat melembabkan kulit bersisik (flaky skin) akibat kering",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1074646451,
+        1615410900
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 408596062,
+      "text": "148. Moisturizer dapat melembabkan kulit kasar (akibat kulit kering) setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        2067655097,
+        1503909930
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1403071441,
+      "text": "149. Moisturizer mengurangi kulit kasar dan mengelupas pada area kulit yang mengalami dehidrasi setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        917010039,
+        1647080990
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 250573491,
+      "text": "150. Setelah 1 hari menggunakan Moisturizer, kulit yang kering/bersisik berkurang",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        217226125,
+        963742936
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 2093141009,
+      "text": "151. Setelah 1 hari digunakan, Moisturizer membantu mencegah kulit menjadi kering saat aktivitas outdoor.",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        809679211,
+        383946169
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1320690195,
+      "text": "152. Moisturizer membuat pori-pori terlihat lebih kecil setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        938391620,
+        13309935
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1771454617,
+      "text": "153. Moisturizer membuat pori-pori lebih tidak terlihat (less visible) setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        581645048,
+        874009597
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 781982126,
+      "text": "154. Moisturizer membuat tampilan pori-pori terlihat sedikit samar atau lebih halus setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        173880549,
+        621883729
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 295268812,
+      "text": "155. Moisturizer tidak pedih di mata setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        537151896,
+        1989515987
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1871031897,
+      "text": "156. Moisturizer tidak ada rasa panas, perih, gatal, stinging, dan redness setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1266276181,
+        1810224669
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 282351343,
+      "text": "157. Moisturizer tidak menyebabkan rasa perih/cekat-cekit/stinging setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1985167147,
+        1475895240
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 2004468625,
+      "text": "158. Moisturizer tidak menyebabkan rasa gatal setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        444224468,
+        319508447
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 904710006,
+      "text": "159. Moisturizer tidak menyebabkan rasa panas/terbakar setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        578314882,
+        371818802
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 2024876966,
+      "text": "160. Moisturizer terasa nyaman digunakan pada kulit yang baru dicukur setelah 1 hari pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        95297683,
+        1738990193
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 642541969,
+      "text": "161. Moisturizer tidak menimbulkan kemerahan setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1760711900,
+        874111008
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1089552722,
+      "text": "162. Setelah 1 hari digunakan, Moisturizer tidak menimbulkan gejala kulit sensitif yang terjadi pada saya",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        2056549846,
+        505091912
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 568917333,
+      "text": "163. Setelah 1 hari digunakan, Moisturizer tidak menimbulkan rasa perih ketika digunakan pasca bercukur.",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        582502571,
+        712733712
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1600257214,
+      "text": "164. Penggunaan Moisturizer tidak menimbulkan bruntusan/jerawat setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1671739389,
+        1595260596
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1052027568,
+      "text": "165. Penggunaan Moisturizer tidak menimbulkan komedo setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        314328852,
+        1287333905
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 467364460,
+      "text": "166. Penggunaan Moisturizer tidak menyebabkan kulit menjadi kering setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1703061211,
+        928569262
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1961795596,
+      "text": "167. Moisturizer nyaman digunakan setelah 1 hari pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1140183798,
+        316012424
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 2039159880,
+      "text": "168. Moisturizer nyaman digunakan pada pagi hari setelah 1 hari pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1226909659,
+        2124349021
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 337143295,
+      "text": "169. Moisturizer nyaman digunakan pada malam hari setelah 1 hari pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1349865904,
+        954501188
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 2083227580,
+      "text": "170. Moisturizer nyaman untuk digunakan bersamaan dengan sunscreen setelah 1 hari pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        671139627,
+        1640938547
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 2103123961,
+      "text": "171. Moisturizer cocok digunakan untuk tipe kulit saya",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1825296612,
+        601394664
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1820646224,
+      "text": "172. Moisturizer terasa cocok digunakan untuk semua tipe kulit bahkan tipe kulit sensitif setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1373448635,
+        814019241
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 894563405,
+      "text": "173. Setelah 1 hari menggunakan Moisturizer, kulit menjadi tidak mudah kering saat berada di ruangan ber-AC",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1536422392,
+        1550672243
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 618231763,
+      "text": "174. Setelah 1 hari menggunakan Moisturizer, kulit tetap terasa lembap meskipun berada di lingkungan ber-AC",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        603305884,
+        755075363
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1101984012,
+      "text": "175. Setelah 1 hari menggunakan Moisturizer, kulit tidak terasa kering saat beraktivitas di luar ruangan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1467182384,
+        2023773113
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 145520451,
+      "text": "176. Moisturizer menjaga kulit dari dehidrasi akibat penggunaan AC atau kegiatan outdoor setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        337653578,
+        1567986075
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 712485005,
+      "text": "177. Moisturizer membuat kulit nyaman tanpa rasa kering setelah 1 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        744341411,
+        15962114
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1423304350,
+      "text": "Keluhan MOISTURIZER A H1",
+      "type": 8,
+      "type_name": "section",
+      "entries": [],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 879697915,
+      "text": "Gatal",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        815059797
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 2124364840,
+      "text": "Keluhan Gatal muncul pada Hari ke",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        664205579
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1447947821,
+      "text": "Keluhan Gatal muncul di area",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        893254818
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1980639030,
+      "text": "Keterangan Gatal yang dirasakan",
+      "type": 5,
+      "type_name": "scale",
+      "entries": [
+        321208546
+      ],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 2034274984,
+      "text": "Perih (kemerahan hingga meradang)",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        2138947818
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 846951534,
+      "text": "Keluhan Perih muncul pada Hari ke",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        409515149
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1045345699,
+      "text": "Keluhan Perih muncul di area",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        1534544966
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1313311917,
+      "text": "Keterangan Perih yang dirasakan",
+      "type": 5,
+      "type_name": "scale",
+      "entries": [
+        362856790
+      ],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 128873282,
+      "text": "Panas/Burning",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        640064328
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1285299866,
+      "text": "Keluhan Panas/Burning muncul pada Hari ke",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        1224786000
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1383783329,
+      "text": "Keluhan Panas/Burning muncul di area",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        581220202
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 38394803,
+      "text": "Keterangan Panas/Burning yang dirasakan",
+      "type": 5,
+      "type_name": "scale",
+      "entries": [
+        794183348
+      ],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 107583164,
+      "text": "Cekat-Cekit",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        32634069
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 574261278,
+      "text": "Keluhan Cekat-Cekit muncul pada Hari ke",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        2059021186
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1601439634,
+      "text": "Keluhan Cekat-Cekit muncul di area",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        644123150
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 837958650,
+      "text": "Keterangan Cekit-Cekit yang dirasakan",
+      "type": 5,
+      "type_name": "scale",
+      "entries": [
+        596824465
+      ],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1951355679,
+      "text": "Keluhan Lainnya",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        159017675
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 616041379,
+      "text": "Keluhan muncul pada Hari ke",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        107654505
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 869635446,
+      "text": "Keluhan muncul di area",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        1754200190
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1775082041,
+      "text": "Keterangan yang dirasakan",
+      "type": 5,
+      "type_name": "scale",
+      "entries": [
+        1084722580
+      ],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 984716106,
+      "text": "Keluhan MOISTURIZER B H1",
+      "type": 8,
+      "type_name": "section",
+      "entries": [],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1023336521,
+      "text": "Gatal",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1558513730
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 989346537,
+      "text": "Keluhan Gatal muncul pada Hari ke",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        937555313
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 2013640638,
+      "text": "Keluhan Gatal muncul di area",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        116295988
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 797496362,
+      "text": "Keterangan Gatal yang dirasakan",
+      "type": 5,
+      "type_name": "scale",
+      "entries": [
+        1128683193
+      ],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 6621132,
+      "text": "Perih (kemerahan hingga meradang)",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1659345640
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 946013139,
+      "text": "Keluhan Perih muncul pada Hari ke",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        1374551495
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 309530665,
+      "text": "Keluhan Perih muncul di area",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        483215720
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1947938681,
+      "text": "Keterangan Perih yang dirasakan",
+      "type": 5,
+      "type_name": "scale",
+      "entries": [
+        737830750
+      ],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1943499219,
+      "text": "Panas/Burning",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        2016662409
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 668987139,
+      "text": "Keluhan Panas/Burning muncul pada Hari ke",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        2011784427
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1575502878,
+      "text": "Keluhan Panas/Burning muncul di area",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        479019322
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1310308393,
+      "text": "Keterangan Panas/Burning yang dirasakan",
+      "type": 5,
+      "type_name": "scale",
+      "entries": [
+        412186598
+      ],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 74733977,
+      "text": "Cekat-Cekit",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1875113756
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1018013803,
+      "text": "Keluhan Cekat-Cekit muncul pada Hari ke",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        1037248234
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1187776292,
+      "text": "Keluhan Cekat-Cekit muncul di area",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        2092378656
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 482550658,
+      "text": "Keterangan Cekit-Cekit yang dirasakan",
+      "type": 5,
+      "type_name": "scale",
+      "entries": [
+        1166270973
+      ],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1803281452,
+      "text": "Keluhan Lainnya",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        677368797
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1460629421,
+      "text": "Keluhan muncul pada Hari ke",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        496205825
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 11700367,
+      "text": "Keluhan muncul di area",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        1692194121
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1290130275,
+      "text": "Keterangan yang dirasakan",
+      "type": 5,
+      "type_name": "scale",
+      "entries": [
+        567866562
+      ],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 335894701,
+      "text": "Kesimpulan H7",
+      "type": 8,
+      "type_name": "section",
+      "entries": [],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1102488857,
+      "text": "1A. Dari feel yang dirasakan, Apakah Anda menyukai MOISTURIZER A",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        852310478
+      ],
+      "options": [
+        "Ya, Saya suka",
+        "Tidak, Saya tidak suka"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1154789998,
+      "text": "Skala kepuasan terhadap feel yang dirasakan dan efikasi dari MOISTURIZER A. Keterangan kepuasan yang dirasakan :",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1539887194
+      ],
+      "options": [
+        "1. Sangat tidak suka sekali",
+        "2. Sangat tidak suka",
+        "3. Tidak suka",
+        "4. Antara suka dan tidak suka",
+        "5. Suka",
+        "6. Sangat suka",
+        "7. Sangat suka sekali"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1025198915,
+      "text": "1B. Dari feel yang dirasakan, Apakah Anda menyukai MOISTURIZER B",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1311586641
+      ],
+      "options": [
+        "Ya, Saya suka",
+        "Tidak, Saya tidak suka"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1665145888,
+      "text": "Skala kepuasan terhadap feel yang dirasakan dan efikasi dari MOISTURIZER B. Keterangan kepuasan yang dirasakan :",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        561668375
+      ],
+      "options": [
+        "1. Sangat tidak suka sekali",
+        "2. Sangat tidak suka",
+        "3. Tidak suka",
+        "4. Antara suka dan tidak suka",
+        "5. Suka",
+        "6. Sangat suka",
+        "7. Sangat suka sekali"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1314045464,
+      "text": "2A. Dari manfaat yang dirasakan, Apakah Anda berminat membeli MOISTURIZER A",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1473334897
+      ],
+      "options": [
+        "Ya, saya berminat",
+        "Tidak, saya tidak berminat"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1692393209,
+      "text": "Skala minat untuk membeli MOISTURIZER A",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        696890164
+      ],
+      "options": [
+        "1. Saya pasti tidak akan membelinya",
+        "2. Saya mungkin tidak akan membelinya",
+        "3. Saya tidak yakin kalo saya akan membelinya atau tidak",
+        "4. Saya mungkin akan membelinya",
+        "5. Saya pasti akan membelinya"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 613441235,
+      "text": "2B. Dari manfaat yang dirasakan, Apakah Anda berminat membeli MOISTURIZER B",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1968314351
+      ],
+      "options": [
+        "Ya, saya berminat",
+        "Tidak, saya tidak berminat"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 970931663,
+      "text": "Skala minat untuk membeli MOISTURIZER B",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1618424153
+      ],
+      "options": [
+        "1. Saya pasti tidak akan membelinya",
+        "2. Saya mungkin tidak akan membelinya",
+        "3. Saya tidak yakin kalo saya akan membelinya atau tidak",
+        "4. Saya mungkin akan membelinya",
+        "5. Saya pasti akan membelinya"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1237685792,
+      "text": "3. Jika kedua produk MOISTURIZER ini ada dipasaran, mana yang akan Anda pilih untuk dibeli?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        2014430882
+      ],
+      "options": [
+        "MOISTURIZER A",
+        "MOISTURIZER B"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 766234168,
+      "text": "Alasan Anda memilih MOISTURIZER A/MOISTURIZER B?",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        127105956
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 549195796,
+      "text": "4. Jika dibandingkan dengan produk yang biasa Anda gunakan, produk mana yang lebih bagus?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1455675619
+      ],
+      "options": [
+        "MOISTURIZER A",
+        "MOISTURIZER B",
+        "PRODUK YANG BIASA SAYA GUNAKAN"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 698945471,
+      "text": "Alasan Anda memilih MOISTURIZER A/MOISTURIZER B/PRODUK YANG BIASA ANDA GUNAKAN?",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        1332129119
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1639896846,
+      "text": "5A. Jika dibandingkan dengan produk yang sebelumnya Anda gunakan, apakah Anda ingin pindah ke MOISTURIZER A yang sedang dicoba ?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        337269365
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1713760038,
+      "text": "Alasan Anda ingin/tidak ingin pindah ke MOISTURIZER A yang sedang dicoba ?",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        1091945061
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 403065470,
+      "text": "5B. Jika dibandingkan dengan produk yang sebelumnya Anda gunakan, apakah Anda ingin pindah ke MOISTURIZER B yang sedang dicoba ?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        176937639
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 335537922,
+      "text": "Alasan Anda ingin/tidak ingin pindah ke MOISTURIZER B yang sedang dicoba ?",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        1428925336
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 658220995,
+      "text": "6A. Jika Ada, sebutkan hal-hal yang tidak anda sukai dari MOISTURIZER A",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        659621290
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 542797632,
+      "text": "6B. Jika Ada, sebutkan hal-hal yang tidak anda sukai dari MOISTURIZER B",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        1515200698
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1316333672,
+      "text": "7A. Jika Ada, sebutkan hal-hal yang anda sukai dari MOISTURIZER A",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        935137350
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1479302979,
+      "text": "7B. Jika Ada, sebutkan hal-hal yang anda sukai dari MOISTURIZER B",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        934284463
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1103750748,
+      "text": "8A. Berikan komentar anda mengenai produk MOISTURIZER A",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        2124270352
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 2090972268,
+      "text": "8B. Berikan komentar anda mengenai produk MOISTURIZER B",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        1664086933
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 925060368,
+      "text": "9A. Secara overall, apakah anda menyukai produk MOISTURIZER A ini?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        440777383
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 982044702,
+      "text": "Karena...",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        719875659
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 528999374,
+      "text": "9B. Secara overall, apakah anda menyukai produk MOISTURIZER B ini?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        193780115
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 781015082,
+      "text": "Karena...",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        1345898594
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1604450781,
+      "text": "10. Jika dibandingkan, produk MOISTURIZER mana yang lebih disuka?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1702706554
+      ],
+      "options": [
+        "MOISTURIZER A",
+        "MOISTURIZER B"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1528450736,
+      "text": "Karena...",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        718663123
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 245452605,
+      "text": "11A. Berikan testimoni yang anda rasakan ketika menggunakan produk MOISTURIZER A",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        1921607839
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1336120332,
+      "text": "11B. Berikan testimoni yang anda rasakan ketika menggunakan produk MOISTURIZER B",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        1327753125
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 999007359,
+      "text": "12A. Apakah anda ingin membeli produk MOISTURIZER A ini?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1353737005
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1017625621,
+      "text": "Karena...",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        273274312
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1607048933,
+      "text": "12B. Apakah anda ingin membeli produk MOISTURIZER B ini?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1952088899
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 903545916,
+      "text": "Karena...",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        540478181
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 766832860,
+      "text": "13. Apa alasan utama anda saat membeli produk MOISTURIZER?",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        1193804726
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1963264384,
+      "text": "BAGIAN II - EVALUASI MANFAAT PRODUK MOISTURIZER – HARI KE-7",
+      "type": 8,
+      "type_name": "section",
+      "entries": [],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 67392763,
+      "text": "1. Apa yang Anda rasakan setelah menggunakan MOISTURIZER A selama 7 hari?",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        830565121
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1292706725,
+      "text": "2. Apa yang Anda rasakan setelah menggunakan MOISTURIZER B selama 7 hari?",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        882229793
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1755976145,
+      "text": "Terdapat 7 pilihan di setiap pertanyaan, mohon pilih salah satu yang menurut anda benar. Jika pilihan 1-7 tidak terlihat semua, silahkan digeser ke sebelah kanan.",
+      "type": 6,
+      "type_name": "image",
+      "entries": [],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 669929890,
+      "text": "1. Moisturizer terasa ringan setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1990240166,
+        1994727246
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 2014309227,
+      "text": "2. Moisturizer memberikan hasil akhir matte tanpa kilap setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1272911034,
+        1755970597
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 2030885933,
+      "text": "3. Moisturizer memberikan hasil akhir yang tidak berminyak setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        488159414,
+        1257277253
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1435018411,
+      "text": "4. Moisturizer tidak memberikan rasa berminyak setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1699359474,
+        1598875558
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1368345089,
+      "text": "5. Setelah 7 hari digunakan, Moisturizer tidak memberikan rasa berminyak selama digunakan beraktivitas",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        120883248,
+        399126214
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1932398734,
+      "text": "6. Moisturizer tidak memberikan rasa lengket di kulit setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        988647342,
+        1978504611
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 732267761,
+      "text": "7. Moisturizer terasa ringan tanpa rasa tebal / layer feels setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1183034226,
+        1331868008
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 147921009,
+      "text": "8. Moisturizer memberikan rasa segar pada kulit setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        384284503,
+        510298782
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1179856768,
+      "text": "9. Moisturizer membuat kulit terasa lebih segar seharian setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1603037084,
+        1336369552
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 732203302,
+      "text": "10. Moisturizer membuat kulit terasa segar dan berenergi setelah 7 hari pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        232021527,
+        194689068
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 66739340,
+      "text": "11. Moisturizer membuat kulit langsung terasa lebih segar, bertenaga, dan tampak hidup setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1229543321,
+        866464958
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 442101907,
+      "text": "12. Moisturizer membuat kulit terlihat lebih segar dan tidak lelah setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        51023471,
+        1278174780
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 41680839,
+      "text": "13. Moisturizer membuat kulit terlihat lebih segar dan tidak lelah seharian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        2053984279,
+        1575637308
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1562644437,
+      "text": "14. Setelah 7 hari menggunakan Moisturizer, kulit tampak lebih terhidrasi, segar, dan energized/”awake” dibandingkan hari sebelumnya",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1068739155,
+        907157846
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 343134072,
+      "text": "15. Moisturizer tidak membuat kulit terasa ketarik setelah 7 hari pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1266191020,
+        1682410072
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 654566368,
+      "text": "16. Moisturizer tidak membuat kulit terasa kering ketarik setelah 7 hari pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        601863324,
+        1647066404
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 273784195,
+      "text": "17. Moisturizer membantu mengurangi rasa ketarik dan rasa tidak nyaman pada wajah akibat kulit dehidrasi setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        444803037,
+        1198275873
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1243094576,
+      "text": "18. Moisturizer membuat kulit terasa lebih kenyal (plumpy) setelah 7 hari pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        354953875,
+        1802243389
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 758029374,
+      "text": "19. Moisturizer melembabkan kulit setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        115828045,
+        2077609923
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1456579961,
+      "text": "20. Moisturizer memberikan efek melembabkan wajah setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1552891542,
+        895574176
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1115762931,
+      "text": "21. Moisturizer dapat meningkatkan kelembaban kulit setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        474673542,
+        1722299480
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 394790387,
+      "text": "22. Moisturizer dapat mengurangi kulit kering setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        201554998,
+        454463314
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1633611433,
+      "text": "23. Moisturizer dapat meningkatkan hidrasi kulit setelah 7 hari pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1226268824,
+        1832437976
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 458970721,
+      "text": "24. Moisturizer membuat kulit terasa lebih terhidrasi, berenergi dan segar setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1041366227,
+        372964374
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 731697335,
+      "text": "25. Moisturizer membuat kulit tampak lebih sehat dan berenergi setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1148786680,
+        977547448
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1738995042,
+      "text": "26. Moisturizer membuat kulit wajah tidak mudah kering setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        624579958,
+        2017383791
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 2084769081,
+      "text": "27. Moisturizer membuat kulit terasa lebih kuat dan tidak mudah kering akibat faktor lingkungan (AC, panas, dll) setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        983733528,
+        1149987851
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 698420893,
+      "text": "28. Moisturizer membuat kulit terasa lebih lembab lebih lama setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1262417863,
+        1885714293
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 2116877753,
+      "text": "29. Kelembaban kulit tetap terjaga setelah 7 hari menggunakan Moisturizer",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        273960668,
+        498396842
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1037024551,
+      "text": "30. Hidrasi kulit tetap terjaga setelah 7 hari menggunakan Moisturizer",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        21295286,
+        1391086042
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 575276951,
+      "text": "31. Moisturizer membuat kulit terhidrasi tanpa menyebabkan kulit menjadi berminyak berlebih setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1743181857,
+        1644295206
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 23689878,
+      "text": "32. Moisturizer tidak membuat kulit wajah terasa berminyak setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1661339295,
+        1729634532
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 788577399,
+      "text": "33. Moisturizer tidak membuat kulit wajah tampak berminyak setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1542260892,
+        95244238
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1869252475,
+      "text": "34. Moisturizer dapat mempertahankan kulit dari tampilan wajah yang berminyak setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1787076270,
+        1662304431
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 859441751,
+      "text": "35. Moisturizer mengurangi produksi sebum/minyak berlebih di kulit setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        761842762,
+        1032517542
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 376360897,
+      "text": "36. Setelah 7 hari menggunakan Moisturizer, kulit terasa lebih seimbang (tidak terlalu berminyak dan tidak kering)",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        2101117296,
+        1655973383
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 218117694,
+      "text": "37. Moisturizer memperkuat skin barrier setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1885481224,
+        237458025
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 2056925036,
+      "text": "38. Setelah 7 hari digunakan, Moisturizer membuat skin barrier terasa lebih kuat dan tidak mudah iritasi dari hari ke hari",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        617640887,
+        182231489
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1050030429,
+      "text": "39. Moisturizer memberikan efek menenangkan pada kulit (soothing/calming effect) setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1322407643,
+        1513102507
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 165328494,
+      "text": "40. Setelah 7 hari menggunakan Moisturizer, terasa ada perubahan yang nyata, kulit tampak lebih sehat daripada sebelum menggunakan produk",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        618205275,
+        1472054384
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 139623795,
+      "text": "41. Setelah 7 hari menggunakan Moisturizer, terasa ada perubahan yang nyata, kulit lebih cepat pulih saat sedang iritasi/ dehidrasi",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1290776209,
+        67420540
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1423986763,
+      "text": "42. Setelah 7 hari menggunakan Moisturizer, kulit tampak lebih halus dibandingkan hari sebelumnya",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        500880211,
+        584872307
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1937436677,
+      "text": "43. Setelah 7 hari menggunakan Moisturizer, area kulit yang kering dan mengelupas terlihat lebih berkurang dibandingkan hari sebelumnya",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1365238169,
+        1686600107
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 9611627,
+      "text": "44. Setelah 7 hari menggunakan Moisturizer, kulit tampak semakin tidak kusam dibandingkan hari sebelumnya",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1065482170,
+        342077782
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 101024600,
+      "text": "45. Moisturizer tidak membuat kulit wajah kusam setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        610496022,
+        348562192
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 764965198,
+      "text": "46. Moisturizer membuat kulit terlihat berkurang kusamnya setelah 7 hari pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        628835879,
+        1927962388
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1038964636,
+      "text": "47. Moisturizer tidak membuat wajah menjadi kurang segar setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1636849382,
+        1685713144
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 841256898,
+      "text": "48. Moisturizer dapat membuat kulit wajah terlihat lebih cerah setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        27125954,
+        1260105222
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1249981114,
+      "text": "49. Moisturizer dapat membuat kulit wajah terlihat lebih glowing setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        302355798,
+        1137423622
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1502851342,
+      "text": "50. Moisturizer dapat membuat kulit wajah terlihat lebih cerah dan glowing setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1966107399,
+        1143739790
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 613056662,
+      "text": "51. Moisturizer dapat membuat noda hitam/bekas jerawat berkurang setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        105519522,
+        457591980
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1809449006,
+      "text": "52. Moisturizer dapat memudarkan noda hitam/bekas jerawat setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        770174990,
+        1173607427
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 2080291701,
+      "text": "53. Moisturizer dapat menyamarkan tampilan noda hitam/bekas jerawat setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1010946705,
+        1318335952
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 81391528,
+      "text": "54. Moisturizer membuat tekstur kulit wajah terasa menjadi lebih baik setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1132809764,
+        1608158910
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 494225333,
+      "text": "55. Moisturizer membuat kulit terasa lebih halus dan lembut setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1722989962,
+        141265022
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 325709999,
+      "text": "56. Moisturizer dapat mengurangu tekstur kasar pada kulit setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1127194324,
+        1485302701
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1275656008,
+      "text": "57. Moisturizer membuat tekstur kulit terlihat lebih rata dan tidak kasar setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        815725955,
+        706398602
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 151252230,
+      "text": "58. Moisturizer dapat menghaluskan kulit tidak bersisik (flaky skin) setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1447575970,
+        1247269093
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 377255058,
+      "text": "59. Moisturizer dapat mengurangi tampilan kulit bersisik (flaky skin) setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1616931940,
+        147769218
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1087458570,
+      "text": "60. Moisturizer mengurangi kulit kering yang bersisik dan mengelupas setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        110086377,
+        2044773511
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1200558122,
+      "text": "61. Moisturizer dapat menghaluskan kulit kasar (akibat kulit kering) setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        518633123,
+        1160232220
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1134671064,
+      "text": "62. Moisturizer dapat mengurangi tampilan kulit kulit kasar (akibat kulit kering) setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1921774423,
+        446968855
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 2097190684,
+      "text": "63. Setelah 7 hari digunakan, Moisturizer dapat melembabkan kulit bersisik (flaky skin) akibat kering",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        938530381,
+        194792606
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 2019542925,
+      "text": "64. Moisturizer dapat melembabkan kulit kasar (akibat kulit kering) setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1202103963,
+        515995552
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1369088983,
+      "text": "65. Moisturizer mengurangi kulit kasar dan mengelupas pada area kulit yang mengalami dehidrasi setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1916706765,
+        970059602
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 622138008,
+      "text": "66. Setelah 7 hari menggunakan Moisturizer, kulit yang kering/bersisik berkurang",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        971441705,
+        1275725936
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 216135058,
+      "text": "67. Setelah 7 hari digunakan, Moisturizer membantu mencegah kulit menjadi kering saat aktivitas outdoor.",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1592666407,
+        1431192420
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 159341357,
+      "text": "68. Moisturizer membuat pori-pori terlihat lebih kecil setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1360446806,
+        60792456
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 901250415,
+      "text": "69. Moisturizer membuat pori-pori lebih tidak terlihat (less visible) setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        2003856981,
+        1085960709
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 437706362,
+      "text": "70. Moisturizer membuat tampilan pori-pori terlihat sedikit samar atau lebih halus setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        53767774,
+        664982658
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 498170288,
+      "text": "71. Moisturizer tidak pedih di mata setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        765121154,
+        1030586714
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 38875882,
+      "text": "72. Moisturizer tidak ada rasa panas, perih, gatal, stinging, dan redness setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        312194544,
+        470248614
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 816908730,
+      "text": "73. Moisturizer tidak menyebabkan rasa perih/cekat-cekit/stinging setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1409045712,
+        429480451
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 776403315,
+      "text": "74. Moisturizer tidak menyebabkan rasa gatal setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        331825270,
+        1913128726
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1931589047,
+      "text": "75. Moisturizer tidak menyebabkan rasa panas/terbakar setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        398819823,
+        1765343638
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 326793420,
+      "text": "76. Moisturizer terasa nyaman digunakan pada kulit yang baru dicukur setelah 7 hari pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1364490361,
+        16723634
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1989513893,
+      "text": "77. Moisturizer tidak menimbulkan kemerahan setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        2133196183,
+        1439126632
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 118492316,
+      "text": "78. Setelah 7 hari digunakan, Moisturizer tidak menimbulkan gejala kulit sensitif yang terjadi pada saya",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        103152622,
+        452710567
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 660119894,
+      "text": "79. Setelah 7 hari digunakan, Moisturizer tidak menimbulkan rasa perih ketika digunakan pasca bercukur.",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        689770387,
+        2038888428
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 2117748486,
+      "text": "80. Penggunaan Moisturizer tidak menimbulkan bruntusan/jerawat setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1397308195,
+        1213986534
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 827457960,
+      "text": "81. Penggunaan Moisturizer tidak menimbulkan komedo setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        300932696,
+        867194021
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1501866271,
+      "text": "82. Penggunaan Moisturizer tidak menyebabkan kulit menjadi kering setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1289912646,
+        1559749082
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 763203720,
+      "text": "83. Moisturizer nyaman digunakan setelah 7 hari pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1365967961,
+        935617815
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 246836378,
+      "text": "84. Moisturizer nyaman digunakan pada pagi hari setelah 7 hari pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1083946849,
+        233790775
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 542381707,
+      "text": "85. Moisturizer nyaman digunakan pada malam hari setelah 7 hari pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1809231990,
+        1475993592
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 507178463,
+      "text": "86. Moisturizer nyaman untuk digunakan bersamaan dengan sunscreen setelah 7 hari pemakaian",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        2096248469,
+        1304467995
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 526008890,
+      "text": "87. Moisturizer cocok digunakan untuk tipe kulit saya",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1808931759,
+        1439443756
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1737242943,
+      "text": "88. Moisturizer terasa cocok digunakan untuk semua tipe kulit bahkan tipe kulit sensitif setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1643872155,
+        1078578667
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 602835098,
+      "text": "89. Setelah 7 hari menggunakan Moisturizer, kulit menjadi tidak mudah kering saat berada di ruangan ber-AC",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1157206813,
+        1842753653
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 37768126,
+      "text": "90. Setelah 7 hari menggunakan Moisturizer, kulit tetap terasa lembap meskipun berada di lingkungan ber-AC",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        358425362,
+        98906086
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 225312069,
+      "text": "91. Setelah 7 hari menggunakan Moisturizer, kulit tidak terasa kering saat beraktivitas di luar ruangan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1206880823,
+        1690437003
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1175719972,
+      "text": "92. Moisturizer menjaga kulit dari dehidrasi akibat penggunaan AC atau kegiatan outdoor setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        1858828082,
+        1534095760
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 1652697373,
+      "text": "93. Moisturizer membuat kulit nyaman tanpa rasa kering setelah 7 hari digunakan",
+      "type": 7,
+      "type_name": "grid",
+      "entries": [
+        482561541,
+        1215912539
+      ],
+      "options": [],
+      "grid_rows": [
+        "Row 1",
+        "Row 2"
+      ],
+      "grid_cols": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "value": null
+    },
+    {
+      "id": 2081799632,
+      "text": "Keluhan MOISTURIZER A H7",
+      "type": 8,
+      "type_name": "section",
+      "entries": [],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 294742976,
+      "text": "Gatal",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1843952534
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 2084069579,
+      "text": "Keluhan Gatal muncul pada Hari ke",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        950986888
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1384183559,
+      "text": "Keluhan Gatal muncul di area",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        1562244625
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 2104361360,
+      "text": "Keterangan Gatal yang dirasakan",
+      "type": 5,
+      "type_name": "scale",
+      "entries": [
+        419087959
+      ],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1709694696,
+      "text": "Perih (kemerahan hingga meradang)",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        423059383
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 770876900,
+      "text": "Keluhan Perih muncul pada Hari ke",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        2029284004
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1572834918,
+      "text": "Keluhan Perih muncul di area",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        1296542245
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 454545137,
+      "text": "Keterangan Perih yang dirasakan",
+      "type": 5,
+      "type_name": "scale",
+      "entries": [
+        26038939
+      ],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1751437882,
+      "text": "Panas/Burning",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        425431306
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1385944723,
+      "text": "Keluhan Panas/Burning muncul pada Hari ke",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        1333016204
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1397222093,
+      "text": "Keluhan Panas/Burning muncul di area",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        1308682483
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1873949374,
+      "text": "Keterangan Panas/Burning yang dirasakan",
+      "type": 5,
+      "type_name": "scale",
+      "entries": [
+        646371296
+      ],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 382862298,
+      "text": "Cekat-Cekit",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1593568680
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1510392753,
+      "text": "Keluhan Cekat-Cekit muncul pada Hari ke",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        1899094458
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1545784806,
+      "text": "Keluhan Cekat-Cekit muncul di area",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        1309907234
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 2000928356,
+      "text": "Keterangan Cekit-Cekit yang dirasakan",
+      "type": 5,
+      "type_name": "scale",
+      "entries": [
+        2058584414
+      ],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 913522698,
+      "text": "Keluhan Lainnya",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        1817263656
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1075133574,
+      "text": "Keluhan muncul pada Hari ke",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        1096975435
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1009438901,
+      "text": "Keluhan muncul di area",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        1665670532
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1402949020,
+      "text": "Keterangan yang dirasakan",
+      "type": 5,
+      "type_name": "scale",
+      "entries": [
+        878797450
+      ],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1873604452,
+      "text": "Keluhan MOISTURIZER B H7",
+      "type": 8,
+      "type_name": "section",
+      "entries": [],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 286584183,
+      "text": "Gatal",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        212936283
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 917562602,
+      "text": "Keluhan Gatal muncul pada Hari ke",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        2063398424
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1307341670,
+      "text": "Keluhan Gatal muncul di area",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        511779498
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 346391670,
+      "text": "Keterangan Gatal yang dirasakan",
+      "type": 5,
+      "type_name": "scale",
+      "entries": [
+        1349489884
+      ],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 2127253873,
+      "text": "Perih (kemerahan hingga meradang)",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1054133155
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 111008861,
+      "text": "Keluhan Perih muncul pada Hari ke",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        1764282837
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1954387771,
+      "text": "Keluhan Perih muncul di area",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        983313894
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 605303736,
+      "text": "Keterangan Perih yang dirasakan",
+      "type": 5,
+      "type_name": "scale",
+      "entries": [
+        1835518199
+      ],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 777431830,
+      "text": "Panas/Burning",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1146329132
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 30404052,
+      "text": "Keluhan Panas/Burning muncul pada Hari ke",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        624935359
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 266915513,
+      "text": "Keluhan Panas/Burning muncul di area",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        177686337
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 380850869,
+      "text": "Keterangan Panas/Burning yang dirasakan",
+      "type": 5,
+      "type_name": "scale",
+      "entries": [
+        738589421
+      ],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 999523311,
+      "text": "Cekat-Cekit",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        396548857
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1394503669,
+      "text": "Keluhan Cekat-Cekit muncul pada Hari ke",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        926007931
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1768703481,
+      "text": "Keluhan Cekat-Cekit muncul di area",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        1874982570
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 116438308,
+      "text": "Keterangan Cekit-Cekit yang dirasakan",
+      "type": 5,
+      "type_name": "scale",
+      "entries": [
+        839619109
+      ],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 887522638,
+      "text": "Keluhan Lainnya",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        2019755183
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 199990168,
+      "text": "Keluhan muncul pada Hari ke",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        731425405
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1807110202,
+      "text": "Keluhan muncul di area",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        2146727594
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1972693591,
+      "text": "Keterangan yang dirasakan",
+      "type": 5,
+      "type_name": "scale",
+      "entries": [
+        208663457
+      ],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 695343991,
+      "text": "Catatan Keluhan H7",
+      "type": 8,
+      "type_name": "section",
+      "entries": [],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1597705680,
+      "text": "1. Apakah pada pekan pertama pemakaian MOISTURIZER A muncul jerawat dan beruntus?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        2037636110
+      ],
+      "options": [
+        "Ya, Jerawat",
+        "Ya, Beruntus",
+        "Ya, Jerawat & Bruntus",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 2081278931,
+      "text": "Pada hari ke berapa muncul jerawat?",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        2046854036
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 397865915,
+      "text": "Tanggal muncul jerawat",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        610142108
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1713014605,
+      "text": "Apakah timbulnya jerawat tsb membuat Anda tidak ingin membeli produk ini?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        276099635
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 863116686,
+      "text": "Pada hari ke berapa muncul beruntus?",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        2017008566
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1797925212,
+      "text": "Tanggal muncul beruntus",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        1338413972
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1452777972,
+      "text": "Apakah bruntus disertai gatal dan atau ruam kemerahan di kulit?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1350096313
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 10300282,
+      "text": "Apakah timbulnya bruntus tsb membuat Anda tidak ingin membeli produk ini?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1402673159
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1979695584,
+      "text": "2. Apakah pada pekan pertama pemakaian MOISTURIZER B muncul jerawat dan beruntus?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1882362513
+      ],
+      "options": [
+        "Ya, Jerawat",
+        "Ya, Beruntus",
+        "Ya, Jerawat & Bruntus",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 685020399,
+      "text": "Pada hari ke berapa muncul jerawat?",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        1581538532
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1021409548,
+      "text": "Tanggal muncul jerawat",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        1897787758
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 855394852,
+      "text": "Apakah timbulnya jerawat tsb membuat Anda tidak ingin membeli produk ini?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        149837653
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 858513607,
+      "text": "Pada hari ke berapa muncul beruntus?",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        431496650
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1395725947,
+      "text": "Tanggal muncul beruntus",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        1454679431
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1119817891,
+      "text": "Apakah bruntus disertai gatal dan atau ruam kemerahan di kulit?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        692796850
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1165163947,
+      "text": "Apakah timbulnya bruntus tsb membuat Anda tidak ingin membeli produk ini?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        999749123
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    }
+  ]
+}

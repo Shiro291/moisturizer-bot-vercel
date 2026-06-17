@@ -1,0 +1,262 @@
+{
+  "form_id": "e/1FAIpQLSf29H85qmjabEp-4FHBnMZSY7j3xnFtRAMaoXaTUTgXfrCXbA",
+  "title": "Diary Penggunaan Moisturizer-3 (UE-KHM-3)",
+  "scraped_at": "2026-06-12T00:00:00",
+  "day1_start": "2026-06-11",
+  "items": [
+    {
+      "id": 541770751,
+      "text": "Nama Lengkap",
+      "type": 0,
+      "type_name": "text",
+      "entries": [
+        1045476773
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 510910271,
+      "text": "Hari ke-",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1265018843
+      ],
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 2071857896,
+      "text": "PENGGUNAAN PRODUK MOISTURIZER",
+      "type": 8,
+      "type_name": "section",
+      "entries": [],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 211806253,
+      "text": "Produk MOISTURIZER yang anda pakai hari ini di bagian kanan?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        990032891
+      ],
+      "options": [
+        "MOISTURIZER A",
+        "MOISTURIZER B"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 7490694,
+      "text": "Produk MOISTURIZER yang anda pakai hari ini di bagian kiri?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1341271198
+      ],
+      "options": [
+        "MOISTURIZER A",
+        "MOISTURIZER B"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1507197910,
+      "text": "1. Apakah hari ini Anda beraktivitas di luar ruangan (outdoor) selama lebih dari 1 jam?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        322975154
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 448034976,
+      "text": "Jika Ya, sebutkan aktivitas apa yang Anda lakukan",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        934185340
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 367381105,
+      "text": "2. Apakah hari ini Anda melakukan olahraga?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        2137378233
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 710352001,
+      "text": "3. Apakah hari ini Anda mengalami kesulitan tidur?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        189686716
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 633174280,
+      "text": "4. Apakah hari ini Anda merasakan stress?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        546528540
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 2008017380,
+      "text": "5. Apakah hari ini Anda makan makanan berminyak?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        1671578472
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 355589890,
+      "text": "6. Apakah hari ini Anda minum minuman produk susu?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        798979761
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1050750727,
+      "text": "7. Apakah hari ini Anda makan makanan dan minum minuman yang mengandung gula tinggi?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        481670170
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 1193312437,
+      "text": "Bangun tidur jam berapa Anda hari ini?",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        1834055474
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 78935812,
+      "text": "Tidur jam berapa Anda hari ini?",
+      "type": 1,
+      "type_name": "paragraph",
+      "entries": [
+        703241057
+      ],
+      "options": [],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    },
+    {
+      "id": 966533031,
+      "text": "Apakah anda bercukur hari ini?",
+      "type": 2,
+      "type_name": "radio",
+      "entries": [
+        921401546
+      ],
+      "options": [
+        "Ya",
+        "Tidak"
+      ],
+      "grid_rows": [],
+      "grid_cols": [],
+      "value": null
+    }
+  ]
+}
